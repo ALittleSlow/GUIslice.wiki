@@ -15,3 +15,6 @@ There are a number of steps required in a sketch to create a page.
 
 ## Button callbacks
 Not sure yet whether it's better to do actions within the callback, or to set a flag in the global workspace and check the flag in loop().
+
+## Debugging
+In GUIslice_Config.h, what is the difference between DEBUG_ERR and the DBG_* settings?
