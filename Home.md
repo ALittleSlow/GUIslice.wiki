@@ -17,4 +17,6 @@ There are a number of steps required in a sketch to create a page.
 Not sure yet whether it's better to do actions within the callback, or to set a flag in the global workspace and check the flag in loop().
 
 ## Debugging
-In GUIslice_Config.h, what is the difference between DEBUG_ERR and the DBG_* settings?
+Rule #1: Set DEBUG_ERR to 1 and check your serial output. A lot of common errors will get logged there. And as I make catchable mistakes that aren't logged there, I'm adding checks and logs.
+
+In GUIslice_Config.h, what is the difference between DEBUG_ERR and the DBG_* definitions? DEBUG_ERR determines how the debug functions are defined. The DBG_* definitions determine what is logged.
