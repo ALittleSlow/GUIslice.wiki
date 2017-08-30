@@ -5,5 +5,13 @@ You should visit [ImpulseAdventure's Wiki](https://github.com/ImpulseAdventure/G
 # User Guide
 ## Screenshots
 Yeah, screenshots of the different elements would be nice.
+## Pages
+There are a number of steps required in a sketch to create a page.
++ add the page to your enumerated list of pages
++ adjust MAX_PAGE
++ instantiate the page's Elem and ElemRef collections in the global scope
++ call gslc_PageAdd() in setup()
++ create the elements on the page
+
 ## Button callbacks
 Not sure yet whether it's better to do actions within the callback, or to set a flag in the global workspace and check the flag in loop().
