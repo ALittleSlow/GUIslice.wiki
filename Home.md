@@ -20,3 +20,5 @@ Not sure yet whether it's better to do actions within the callback, or to set a 
 Rule #1: Set DEBUG_ERR to 1 and check your serial output. A lot of common errors will get logged there. And as I make catchable mistakes that aren't logged there, I'm adding checks and logs.
 
 In GUIslice_Config.h, what is the difference between DEBUG_ERR and the DBG_* definitions? DEBUG_ERR determines how the debug functions are defined. The DBG_* definitions determine what is logged.
+### Development
+If you add debug messages to the lib, surround them with an #ifdef DBG_*/#endif so users only get them if they want them. If you don't know with DBG_* to use, use DBG_LOG.
