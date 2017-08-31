@@ -21,4 +21,4 @@ Rule #1: Set DEBUG_ERR to 1 and check your serial output. A lot of common errors
 
 In GUIslice_Config.h, what is the difference between DEBUG_ERR and the DBG_* definitions? DEBUG_ERR determines how the debug functions are defined. The DBG_* definitions determine what is logged.
 ### Development
-If you add debug messages to the lib, surround them with an #ifdef DBG_*/#endif so users only get them if they want them. If you don't know with DBG_* to use, use DBG_LOG.
+If you add debug messages to the lib, surround them with an #ifdef DBG_*\/#endif so users only get them if they want them. If you don't know with DBG_* to use, use DBG_LOG.
